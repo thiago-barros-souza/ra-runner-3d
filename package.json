@@ -1,0 +1,27 @@
+{
+  "name": "ra-runner-3d",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Jogo de corrida com realidade aumentada controlado por movimentos do corpo (MediaPipe Pose + Three.js + React)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host --bypass-lock",
+    "build": "vite build",
+    "preview": "vite preview --host --bypass-lock",
+    "test": "node --test \"tests/*.test.js\"",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "dependencies": {
+    "@mediapipe/tasks-vision": "^1.5.0",
+    "@react-three/fiber": "^9.8.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.4.0",
+    "prettier": "^3.10.3",
+    "vite": "^8.4.6"
+  }
+}
